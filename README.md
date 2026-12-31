@@ -45,10 +45,10 @@ py -3.11 -m venv .venv
 **3. Install the packages**
 
 ```bash
-pip install "scikit-learn==1.1.3" "numpy<1.24" "pandas<2" joblib streamlit
+pip install -r requirements.txt
 ```
 
-Keep scikit-learn at 1.1.3, because the saved model was created with that version. Use this command rather than `requirements.txt`, which pins older packages that don't install on Python 3.11.
+Keep scikit-learn at 1.1.3, because the saved model was created with that version.
 
 **4. Start the app**
 
