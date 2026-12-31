@@ -123,6 +123,7 @@ if st.button('Is This Mushroom Poisonous? '):
 
     elif result[0] == 'e':
         # if Mushroom is predicted as not poisonous
-        st.header('NO, With 99.9% accuracy, I can say this mushroom does not contain Poison')
+        st.header('The model predicts this mushroom is not poisonous')
+        st.warning('Never eat a wild mushroom based on this app. It was trained on simulated data and can be wrong.')
         st.image("""https://www.udiscovermusic.com/wp-content/uploads/2020/11/Mo%CC%88tley-Cru%CC%88e-GettyImages-1202277301.jpg""")
         st.markdown('Photo: Ross Marino/Getty Images')
